@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Action notifications",
+    "description": "Turns approvals, user questions, plan reviews, and completed agent work into notifications that reach you where you are: an in-app toast when you are viewing another Session, or a native Windows or Linux notification when the window is hidden, unfocused, or closed. Clicking a notification opens the relevant Session in the desktop app or browser you were last using. Completed work is announced when a running Session becomes idle; subagent Sessions and turns you cancelled are skipped."
+  }
+}

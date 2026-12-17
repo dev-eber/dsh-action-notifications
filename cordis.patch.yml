@@ -1,0 +1,13 @@
+# Notifications for blocking user actions and completed agent work.
+- insert:
+    - id: dsh-action-notifications
+      name: 'dsh-action-notifications'
+      config:
+        enabled: true
+        inApp: true
+        native: true
+        completion: true
+        delayMs: 700
+        toastTimeoutMs: 15000
+        nativeTimeoutMs: 20000
+        language: auto
