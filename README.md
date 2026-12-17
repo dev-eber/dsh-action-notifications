@@ -1,10 +1,38 @@
 # Action notifications
 
+**English** · [Русский](https://github.com/dev-eber/dsh-action-notifications/blob/main/README.ru.md)
+
 Desktop and in-app notifications for DeepSeek Harness actions that block a Session while they wait for a person, and for agent work that finishes in a Session.
 
 ## Installation
 
 Install the npm package `dsh-action-notifications` as a bundle in DSH's Plugin Manager, then enable it if it is not enabled automatically. The package requires DeepSeek Harness `^0.3.0-rc.3` and supports Windows and Linux for native notifications.
+
+## Screenshots
+
+The screenshots show the plugin in DeepSeek Harness on Windows with sample session and question text.
+
+### Notifications settings
+
+**Settings → Notifications — switches**
+
+![Notifications settings in DeepSeek Harness: general switches](docs/screenshots/settings-general-en.png)
+
+**Settings → Notifications — timing and language**
+
+![Notifications settings in DeepSeek Harness: timing and language](docs/screenshots/settings-timing-en.png)
+
+### In-app toast
+
+Shown when you are viewing another Session while an action needs your attention.
+
+![In-app notification toast in DeepSeek Harness](docs/screenshots/toast-en.png)
+
+### Windows system notification
+
+Shown by DSH Desktop when no attended page is available. Windows attributes the notification to **DeepSeek Harness**; clicking it raises the app and opens the waiting Session.
+
+![Windows notification from DeepSeek Harness](docs/screenshots/system-notification-en.png)
 
 ## What triggers a notification
 
@@ -104,3 +132,7 @@ Completion announcements are one-shot delivery events rather than pending user a
 - Windows native notifications require a live DeepSeek Harness Desktop window. Windows shows the app name, icon, and notification grouping of the installed DSH Desktop app; the plugin intentionally does not spawn a PowerShell NotifyIcon helper.
 - Desktop activation relies on finding the shell from the Host's process ancestry, and on the desktop's focus policy. KDE uses KWin scripting, so a visible or minimized window is restored and raised; other Linux compositors may still refuse focus, in which case the browser fallback is used. If the Host was started independently of the desktop app, the app may not be detected. On Windows the `user32` restore/foreground and relaunch path is used; it was exercised with DSH Desktop 0.3.0-rc.3.
 - If the token entry URL provider is unavailable (for example, a composition without token authentication), the click URL still carries the Session, but the default browser must have its own valid DSH login.
+
+## License
+
+[MIT](LICENSE) © 2026 dev-eber

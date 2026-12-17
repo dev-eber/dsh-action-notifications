@@ -2,6 +2,16 @@
   "name": "dsh-action-notifications",
   "version": "1.0.0",
   "description": "Windows/Linux desktop notifications and in-app toasts for DSH approvals, questions, plan reviews, and completed agent work.",
+  "license": "MIT",
+  "author": "dev-eber",
+  "homepage": "https://github.com/dev-eber/dsh-action-notifications#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-eber/dsh-action-notifications.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dev-eber/dsh-action-notifications/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -22,7 +32,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.ru.md",
+    "docs/screenshots"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.3"
